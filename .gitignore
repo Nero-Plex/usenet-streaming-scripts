@@ -1,0 +1,15 @@
+# Real config with API keys - never commit
+config/config.ps1
+
+# Logs
+*.log
+logs/
+
+# Local scratch
+*.tmp
+scratch/
+
+# Windows / editor
+Thumbs.db
+.DS_Store
+.vscode/
