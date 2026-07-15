@@ -1,6 +1,8 @@
 # Usenet Streaming Scripts
 
-Companion PowerShell toolkit for **[The Windows-Native Usenet Streaming Guide](../usenet-streaming-guide.md)**. Production-ready scripts for setting up, running, and reconciling a NUC-class Windows 11 Plex/Jellyfin library backed by NzbDAV, rclone, and the Arrs.
+> **Read the full guide → [The Windows-Native Usenet Streaming Guide](docs/usenet-streaming-guide.md)**
+
+Companion PowerShell toolkit for **[The Windows-Native Usenet Streaming Guide](docs/usenet-streaming-guide.md)**. Production-ready scripts for setting up, running, and reconciling a NUC-class Windows 11 Plex/Jellyfin library backed by NzbDAV, rclone, and the Arrs.
 
 Every destructive script supports `-WhatIf`. Every script that touches SQLite backs it up first. All output goes to timestamped log files under your configured log root.
 
@@ -107,7 +109,7 @@ Run in this order:
 
 ### "Seerr / Portainer / Jellyseerr won't start after a crash"
 
-- Check the [Troubleshooting section](../usenet-streaming-guide.md#troubleshooting-reference) of the main guide
+- Check the [Troubleshooting section](docs/usenet-streaming-guide.md#troubleshooting-reference) of the main guide
 - Each has a documented WAL / DB recovery procedure
 
 ### "The reconciliation has been running for weeks and everything is a mess"
